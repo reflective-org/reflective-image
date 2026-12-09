@@ -46,4 +46,4 @@ dependencies:
     - arraylake==1.2.0
     - issue-creds
     - jupyterlab-branding-extension==1.0.36
-    - reflective-data-catalog
+    - reflective-data-catalog==1.0.5
